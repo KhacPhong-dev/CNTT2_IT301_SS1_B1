@@ -1,7 +1,3 @@
-"""Tự kiểm tra bài làm. Chạy trong thư mục của bài: python kiem_tra.py
-
-Mỗi mục in ĐẠT, CHƯA ĐẠT (kèm lý do), CHƯA LÀM hoặc LỖI. Không sửa tệp này.
-"""
 import threading as _threading
 
 
