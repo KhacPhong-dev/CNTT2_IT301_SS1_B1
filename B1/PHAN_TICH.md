@@ -12,10 +12,10 @@ Ban đầu i = 0, checked = 0. Kết quả sau từng lượt lặp trên danh s
 
 | Lượt | i | checked | Đơn đang xét | Ghi chú |
 |---|---|---|---|---|
-| 1 | 1 | 1 | DH0901 (Đã giao) | Xét week[0], khác mã DH0903 nên tăng i lên 1 |
-| 2 | 1 | 1 | DH0902 (Đã hủy) | Xét week[1], gặp đơn hủy nên dính continue |
-| 3 | 1 | 1 | DH0902 (Đã hủy) | Vẫn ở week[1], lại gặp continue quay lên đầu vòng lặp |
-| 4 | 1 | 1 | DH0902 (Đã hủy) | Lặp lại giống hệt lượt 2 và 3 |
+| 1 | 1 | 1 | DH0901 | Xét week[0], khác mã DH0903 nên tăng i lên 1 |
+| 2 | 1 | 1 | DH0902 | Xét week[1], gặp đơn hủy nên dính continue |
+| 3 | 1 | 1 | DH0902 | Vẫn ở week[1], lại gặp continue quay lên đầu vòng lặp |
+| 4 | 1 | 1 | DH0902 | Lặp lại giống hệt lượt 2 và 3 |
 
 Từ lượt 2 trở đi, giá trị của i giữ nguyên bằng 1 không đổi nữa.
 
